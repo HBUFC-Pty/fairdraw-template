@@ -28,7 +28,7 @@
     "brand:check": "tsx scripts/brand-check.ts"
   },
   "dependencies": {
-    "@fontsource/atkinson-hyperlegible": "5.3.0",
+    "@fontsource/atkinson-hyperlegible": "5.3.1",
     "@fontsource/barlow-condensed": "5.3.0",
     "@fontsource/bitter": "5.3.0",
     "@fontsource/cormorant-garamond": "5.3.0",
